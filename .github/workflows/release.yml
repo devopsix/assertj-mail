@@ -34,6 +34,8 @@ jobs:
         env:
           AUTO_RELEASE: ${{ vars.AUTO_RELEASE }}
           MAVEN_GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+          MAVEN_CENTRAL_USER: ${{ secrets.MAVEN_CENTRAL_USER }}
+          MAVEN_CENTRAL_PASSWORD: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
         run: >-
           mvn
           --settings .github/settings.xml
