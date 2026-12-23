@@ -1,0 +1,9 @@
+<settings>
+  <servers>
+    <server>
+      <id>central.sonatype.org</id>
+      <username>${env.MAVEN_CENTRAL_USER}</username>
+      <password>${env.MAVEN_CENTRAL_PASSWORD}</password>
+    </server>
+  </servers>
+</settings>
