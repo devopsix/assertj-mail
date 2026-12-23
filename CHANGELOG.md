@@ -1,5 +1,36 @@
 # Changelog
 
+## [1.0.13](https://github.com/devopsix/assertj-mail/compare/v1.0.12...v1.0.13) (2026-12-23)
+
+
+### Dependencies
+
+* Bump actions/create-github-app-token from 3.2.0 to 3.3.0 ([#226](https://github.com/devopsix/assertj-mail/issues/226)) ([b12cb96](https://github.com/devopsix/assertj-mail/commit/b12cb96d4cc852ebb9cf99dc5ce5a60ec5f3f281))
+* Bump actions/create-github-app-token from 3.3.0 to 3.5.0 ([#247](https://github.com/devopsix/assertj-mail/issues/247)) ([ab5bda8](https://github.com/devopsix/assertj-mail/commit/ab5bda862f701a444386f0c1a8aafb24b9a9f1bb))
+* Bump com.github.spotbugs:spotbugs-maven-plugin ([#227](https://github.com/devopsix/assertj-mail/issues/227)) ([040b763](https://github.com/devopsix/assertj-mail/commit/040b7632865afe3d74e4c5ea9811ccab70845e84))
+* Bump com.puppycrawl.tools:checkstyle from 14.1.0 to 14.3.0 ([#225](https://github.com/devopsix/assertj-mail/issues/225)) ([ecf462a](https://github.com/devopsix/assertj-mail/commit/ecf462a115854bd209646db858bc99e910354829))
+* Bump com.puppycrawl.tools:checkstyle from 14.3.0 to 14.4.0 ([#233](https://github.com/devopsix/assertj-mail/issues/233)) ([2d8767c](https://github.com/devopsix/assertj-mail/commit/2d8767c5a1ea515942727f3cc3b787ef565f2b47))
+* Bump com.puppycrawl.tools:checkstyle from 14.4.0 to 14.5.0 ([#240](https://github.com/devopsix/assertj-mail/issues/240)) ([c5f045b](https://github.com/devopsix/assertj-mail/commit/c5f045b7235bd3275a65b8aa08c7651954292fe0))
+* Bump dnsjava:dnsjava from 3.6.5 to 3.7.0 ([#230](https://github.com/devopsix/assertj-mail/issues/230)) ([e99e4c1](https://github.com/devopsix/assertj-mail/commit/e99e4c1670335650ec9a59e1eb7f3d30010da9c5))
+* Bump dnsjava:dnsjava from 3.7.0 to 3.7.1 ([#234](https://github.com/devopsix/assertj-mail/issues/234)) ([93e2b05](https://github.com/devopsix/assertj-mail/commit/93e2b059c034e718234c3a83aa715502653f2eb0))
+* Bump googleapis/release-please-action from 5.0.0 to 5.0.4 ([#246](https://github.com/devopsix/assertj-mail/issues/246)) ([4b3e281](https://github.com/devopsix/assertj-mail/commit/4b3e281bb0ed0374948a590fe0a61f199f23cc7d))
+* Bump org.apache.james:apache-mime4j-core from 0.8.15 to 0.8.16 ([#241](https://github.com/devopsix/assertj-mail/issues/241)) ([a4a4b39](https://github.com/devopsix/assertj-mail/commit/a4a4b39070626bc23b17b52c79893ae0c013eee3))
+* Bump org.apache.james.jdkim:apache-jdkim-library from 0.5 to 0.6 ([#244](https://github.com/devopsix/assertj-mail/issues/244)) ([11f4f56](https://github.com/devopsix/assertj-mail/commit/11f4f56a4dfe5eb56ba5a3329063ec6698a0c8f4))
+* Bump org.apache.maven.plugins:maven-deploy-plugin ([#221](https://github.com/devopsix/assertj-mail/issues/221)) ([8b4a593](https://github.com/devopsix/assertj-mail/commit/8b4a59399be9ec99209fd2e12aadd66ea038217a))
+* Bump org.apache.maven.plugins:maven-enforcer-plugin ([#232](https://github.com/devopsix/assertj-mail/issues/232)) ([e8e051f](https://github.com/devopsix/assertj-mail/commit/e8e051f083b4d43fbd53e7af735967887da57e0e))
+* Bump org.apache.maven.plugins:maven-source-plugin ([#248](https://github.com/devopsix/assertj-mail/issues/248)) ([dab28db](https://github.com/devopsix/assertj-mail/commit/dab28dbaa0054b811a20ecef6649f1f2da1f0d32))
+* Bump org.apache.maven.plugins:maven-surefire-plugin ([#229](https://github.com/devopsix/assertj-mail/issues/229)) ([fd66825](https://github.com/devopsix/assertj-mail/commit/fd6682537c313263affe83b1f65c3e0761fe6f7f))
+* Bump org.apache.maven.plugins:maven-surefire-plugin ([#243](https://github.com/devopsix/assertj-mail/issues/243)) ([6f1901e](https://github.com/devopsix/assertj-mail/commit/6f1901ea5f2ac06d4f2aa77ed46bbb01a9883db5))
+* Bump org.codehaus.mojo:build-helper-maven-plugin ([#220](https://github.com/devopsix/assertj-mail/issues/220)) ([34f2c89](https://github.com/devopsix/assertj-mail/commit/34f2c89e7e022e85fefe73b30c3e4d3e55ad4c00))
+* Bump org.codehaus.mojo:build-helper-maven-plugin ([#235](https://github.com/devopsix/assertj-mail/issues/235)) ([e70e428](https://github.com/devopsix/assertj-mail/commit/e70e428609337930526b78f30b0002a22d8b9aa4))
+* Bump org.codehaus.mojo:build-helper-maven-plugin ([#236](https://github.com/devopsix/assertj-mail/issues/236)) ([0831fb8](https://github.com/devopsix/assertj-mail/commit/0831fb8e09104643f3a676af2478d0127c8dd315))
+* Bump org.codehaus.mojo:build-helper-maven-plugin ([#239](https://github.com/devopsix/assertj-mail/issues/239)) ([d33910c](https://github.com/devopsix/assertj-mail/commit/d33910cf102cb0543cb28c8775883cb9f6bb5adb))
+* Bump org.jacoco:jacoco-maven-plugin from 0.8.15 to 0.8.16 ([#231](https://github.com/devopsix/assertj-mail/issues/231)) ([43c6822](https://github.com/devopsix/assertj-mail/commit/43c682269f0c5349a00670a4fb5689b2dc3a0abe))
+* Bump org.mockito:mockito-core from 5.23.0 to 5.24.0 ([#224](https://github.com/devopsix/assertj-mail/issues/224)) ([ecdddb8](https://github.com/devopsix/assertj-mail/commit/ecdddb8046e5b4ac4042566a3bf337906a3da120))
+* Bump org.mockito:mockito-core from 5.24.0 to 5.25.0 ([#238](https://github.com/devopsix/assertj-mail/issues/238)) ([d6f7190](https://github.com/devopsix/assertj-mail/commit/d6f71902d59b3c90b2c898ed04f2557bcdc49a11))
+* Bump org.slf4j:slf4j-simple from 2.0.19 to 2.0.20 ([#223](https://github.com/devopsix/assertj-mail/issues/223)) ([a71bb38](https://github.com/devopsix/assertj-mail/commit/a71bb382bdd9c589944895d59298c9bd0f36b7d8))
+* Bump org.sonatype.central:central-publishing-maven-plugin ([#228](https://github.com/devopsix/assertj-mail/issues/228)) ([287474e](https://github.com/devopsix/assertj-mail/commit/287474ed01970f8af34a21040c50542a5f0acae6))
+
 ## [1.0.12](https://github.com/devopsix/assertj-mail/compare/v1.0.11...v1.0.12) (2026-09-12)
 
 
